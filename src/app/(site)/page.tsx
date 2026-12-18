@@ -5,6 +5,7 @@ import Image from 'next/image'
 import groupement from '@/assets/groupement.png'
 import logo from '@/assets/logo-teledok.png'
 import { PageShell } from '@/components/PageShell'
+import { VoeuxPopup } from '@/components/VoeuxPopup'
 import { Icon } from '@/components/Icon'
 import { More } from '@/components/More'
 import { Pub } from '@/components/Pub'
@@ -61,6 +62,8 @@ export default async function Page() {
 
   return (
     <PageShell page="pg-home" overlayHeader>
+      {/* Vœux 2027, du 31 décembre au 31 janvier (src/lib/voeux.ts). */}
+      <VoeuxPopup />
       <section className={cx('hero', { 'hero--video': hasVideo })} aria-labelledby="hero-t">
         {!hasVideo && <div className="hero-ph" aria-hidden="true"></div>}
         {hasVideo && (
